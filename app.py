@@ -47,7 +47,7 @@ elif input_method == "Enter Sequence Manually":
 if st.button("Compare"):
         if not sequence1 or not sequence2:
             st.error("❌ Please enter or upload both sequences.")
-        st.stop()
+            st.stop()
 
         if validate_sequence(sequence1, sequence_type) and validate_sequence(sequence2, sequence_type):
 
